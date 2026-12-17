@@ -19,9 +19,29 @@
 
 ## ⭐ 精选项目
 
-### 💍 ai-wedding
+### 💍 [COBLANC · 共白](http://43.142.59.166/)
 
-从产品视角出发探索并构建的 AI 项目，覆盖用户需求、体验设计与产品落地。
+以 AI 闺蜜为视角，结合情侣故事与照片生成精修婚纱照的 Agent。
+
+### 🤝 [少伴](https://github.com/liujing000/shaoban)
+
+拥有长期记忆的 AI 个人助理，帮你记录待办、设定提醒、跟进项目。
+
+### 📸 [上镜AI](https://github.com/liujing000/product_agent)
+
+面向电商商家的内容生成 Agent，根据商品实图、资料与创作需求生成商品图或视频。
+
+### 📚 [StudyHere](https://liujing000.github.io/studyhere-demo/)
+
+上传资料即可生成学习计划、闪卡和题目，一站完成学、练、考、纠。
+
+### 🛠️ [AI工作台](https://github.com/liujing000/AI-work)
+
+与 AI 助手一起补充证据、讨论方案，把想法整理成清晰的文档。
+
+### 🎮 [OPC 生存模拟器](https://scs4ajunmt981rje0cfab.apigateway-cn-beijing.volceapi.com/)
+
+模拟一人公司创业，在客户关系与经营决策中体验赚钱和生存的挑战。
 
 ---
 
