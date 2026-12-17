@@ -19,15 +19,15 @@ I enjoy learning by building—and turning ideas into real experiences.
 
 ## ⭐ Featured projects
 
-### 💍 [COBLANC · 共白](http://43.142.59.166/)
+### 💍 [COBLANC](http://43.142.59.166/)
 
 An AI wedding photo agent that turns a couple’s love story and photos into polished wedding portraits.
 
-### 🤝 [少伴](https://github.com/liujing000/shaoban)
+### 🤝 [Shaoban](https://github.com/liujing000/shaoban)
 
 An AI personal assistant with long-term memory for capturing tasks, setting reminders, and tracking projects.
 
-### 📸 [上镜AI](https://github.com/liujing000/product_agent)
+### 📸 [Shangjing AI](https://github.com/liujing000/product_agent)
 
 An AI content agent that creates product images and videos from merchants’ photos, product details, and creative briefs.
 
@@ -35,11 +35,11 @@ An AI content agent that creates product images and videos from merchants’ pho
 
 Turn uploaded materials into AI study plans, flashcards, and quizzes for learning, practice, testing, and review.
 
-### 🛠️ [AI工作台](https://github.com/liujing000/AI-work)
+### 🛠️ [AI Workspace](https://github.com/liujing000/AI-work)
 
 An AI workspace for gathering evidence, exploring solutions, and turning ideas into clear documents.
 
-### 🎮 [OPC 生存模拟器](https://scs4ajunmt981rje0cfab.apigateway-cn-beijing.volceapi.com/)
+### 🎮 [OPC Survival Simulator](https://scs4ajunmt981rje0cfab.apigateway-cn-beijing.volceapi.com/)
 
 A solo-founder simulation for navigating client relationships, business decisions, and the challenge of making money.
 
